@@ -1,1 +1,23 @@
 Welcome to the Snacks wiki!
+## 회의록
+날짜 | 회의록 | stage
+-- | -- | --
+2022/10/17 ~ 2022/10/23 | 0주차 회의록 | 기획, 멘토링, 팀원모집
+
+## 링크모음
+피그마 : [https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/test](https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/test)
+
+ERD Cloud : 
+
+Github : [https://github.com/Team-Snacks](https://github.com/Team-Snacks)
+
+## 기술스택
+분야 | 기술
+-- | --
+프론트 | HTML, CSS, Typescript, React
+백엔드 | Java, Spring
+DB | AWS RDS(Maria DB)
+배포 | AWS
+
+
+## 컨벤션

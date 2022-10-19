@@ -2,7 +2,7 @@ Welcome to the Snacks wiki!
 ## 회의록
 날짜 | 회의록 | stage
 -- | -- | --
-2022/10/17 ~ 2022/10/23 | 0주차 회의록 | 기획, 멘토링, 팀원모집
+2022/10/17 ~ 2022/10/23 | [0주차 회의록](https://github.com/Team-Snacks/Snacks/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D) | 기획, 멘토링, 팀원모집
 
 ## 링크모음
 피그마 : [https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/snacks?node-id=0%3A1](https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/snacks?node-id=0%3A1)

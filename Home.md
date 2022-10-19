@@ -5,7 +5,7 @@ Welcome to the Snacks wiki!
 2022/10/17 ~ 2022/10/23 | 0주차 회의록 | 기획, 멘토링, 팀원모집
 
 ## 링크모음
-피그마 : [https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/test](https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/test)
+피그마 : [https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/snacks?node-id=0%3A1](https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/snacks?node-id=0%3A1)
 
 ERD Cloud : 
 

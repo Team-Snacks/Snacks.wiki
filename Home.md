@@ -21,3 +21,4 @@ DB | AWS RDS(Maria DB)
 
 
 ## 컨벤션
+front : prettier 설정 세미콜론 X, single quote

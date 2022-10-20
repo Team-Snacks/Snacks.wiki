@@ -22,3 +22,9 @@ DB | AWS RDS(Maria DB)
 
 ## 컨벤션
 front : prettier 설정 세미콜론 X, single quote
+
+
+## 닌자 프로젝트
+10월 20일 (목) ~ 10월 28일 (금)
+
+[Repository](https://github.com/Team-Snacks/Snacks-Ninja)

@@ -29,3 +29,7 @@ front : prettier 설정 세미콜론 X, single quote
 일정 : 10월 20일 (목) ~ 10월 28일 (금)
 
 [Repository](https://github.com/Team-Snacks/Snacks-Ninja)
+
+
+
+

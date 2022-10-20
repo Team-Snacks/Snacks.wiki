@@ -25,6 +25,7 @@ front : prettier 설정 세미콜론 X, single quote
 
 
 ## 닌자 프로젝트
-10월 20일 (목) ~ 10월 28일 (금)
+개요 : 본격적인 개발에 들어가기 전, 닌자 프로젝트를 통해 부족한 부분을 찾고 보완하기 위한 목적으로 닌자 프로젝트 진행   
+일정 : 10월 20일 (목) ~ 10월 28일 (금)
 
 [Repository](https://github.com/Team-Snacks/Snacks-Ninja)

@@ -17,6 +17,7 @@ Github : [https://github.com/Team-Snacks](https://github.com/Team-Snacks)
 백엔드 | Java, Spring
 DB | AWS RDS(Maria DB)
 배포 | AWS
+API | OpenAPI 3.0
 
 
 # 컨벤션

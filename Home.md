@@ -1,17 +1,16 @@
-Welcome to the Snacks wiki!
-## 회의록
+# 회의록
 날짜 | 회의록 | stage
 -- | -- | --
 2022/10/17 ~ 2022/10/23 | [0주차 회의록](https://github.com/Team-Snacks/Snacks/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D) | 기획, 멘토링, 팀원모집
 
-## 링크모음
+# 링크모음
 피그마 : [https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/snacks?node-id=0%3A1](https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/snacks?node-id=0%3A1)
 
 ERD Cloud : 
 
 Github : [https://github.com/Team-Snacks](https://github.com/Team-Snacks)
 
-## 기술스택
+# 기술스택
 분야 | 기술
 -- | --
 프론트 | HTML, CSS, Typescript, React
@@ -20,11 +19,11 @@ DB | AWS RDS(Maria DB)
 배포 | AWS
 
 
-## 컨벤션
+# 컨벤션
 front : prettier 설정 세미콜론 X, single quote
 
 
-## 닌자 프로젝트
+# 닌자 프로젝트
 개요 : 본격적인 개발에 들어가기 전, 닌자 프로젝트를 통해 부족한 부분을 찾고 보완하기 위한 목적으로 닌자 프로젝트 진행   
 일정 : 10월 20일 (목) ~ 10월 28일 (금)
 

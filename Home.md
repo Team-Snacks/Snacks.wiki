@@ -22,7 +22,9 @@ API | OpenAPI 3.0
 
 # 컨벤션
 front : prettier 설정 세미콜론 X, single quote
+
 Git Commit log: [https://www.conventionalcommits.org/en/v1.0.0/](https://www.conventionalcommits.org/en/v1.0.0/)
+
 API: OpenAPI 3.0
 
 

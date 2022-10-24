@@ -1,16 +1,16 @@
-# 회의록
-날짜 | 회의록 | stage
+# 활동일지 (회의, 멘토링, 트러블 슈팅 등...)
+날짜 | 활동일지 | stage
 -- | -- | --
-2022/10/17 ~ 2022/10/23 | [0주차 회의록](https://github.com/Team-Snacks/Snacks/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D) | 기획, 멘토링, 팀원모집
+2022/10/17 ~ 2022/10/23 | [0주차 활동일지](https://github.com/Team-Snacks/Snacks/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D) | 기획, 멘토링, 팀원모집
 
-# 링크모음
+# 협업 도구
 피그마 : [https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/snacks?node-id=0%3A1](https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/snacks?node-id=0%3A1)
 
 ERD Cloud : [https://www.erdcloud.com/d/RZR5mecJkXTbhR2oM](https://www.erdcloud.com/d/RZR5mecJkXTbhR2oM)
 
 Github : [https://github.com/Team-Snacks](https://github.com/Team-Snacks)
 
-# 기술스택
+# 기술 스택
 분야 | 기술
 -- | --
 프론트 | HTML, CSS, Typescript, React
@@ -22,6 +22,8 @@ API | OpenAPI 3.0
 
 # 컨벤션
 front : prettier 설정 세미콜론 X, single quote
+Git Commit log: [https://www.conventionalcommits.org/en/v1.0.0/](https://www.conventionalcommits.org/en/v1.0.0/)
+API: OpenAPI 3.0
 
 
 # 닌자 프로젝트
@@ -29,7 +31,3 @@ front : prettier 설정 세미콜론 X, single quote
 일정 : 10월 20일 (목) ~ 10월 28일 (금)
 
 [Repository](https://github.com/Team-Snacks/Snacks-Ninja)
-
-
-
-

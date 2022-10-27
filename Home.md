@@ -2,6 +2,7 @@
 날짜 | 활동일지 | stage
 -- | -- | --
 2022/10/17 ~ 2022/10/23 | [0주차 활동일지](https://github.com/Team-Snacks/Snacks/wiki/0%EC%A3%BC%EC%B0%A8-%ED%99%9C%EB%8F%99-%EC%9D%BC%EC%A7%80) | 기획, 멘토링, 팀원모집
+2022/10/24 ~ 2022/10/30 | [1주차 활동일지](https://github.com/Team-Snacks/Snacks/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%9C%EB%8F%99-%EC%9D%BC%EC%A7%80) | 닌자 프로젝트 진행
 
 # 협업 도구
 피그마 : [https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/snacks?node-id=0%3A1](https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/snacks?node-id=0%3A1)

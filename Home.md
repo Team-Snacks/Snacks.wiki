@@ -23,11 +23,7 @@ API | OpenAPI 3.0
 
 
 # 컨벤션
-front : prettier 설정 세미콜론 X, single quote
-
-Git Commit log: [https://www.conventionalcommits.org/en/v1.0.0/](https://www.conventionalcommits.org/en/v1.0.0/)
-
-API: OpenAPI 3.0
+[컨벤션 문서 링크](https://github.com/Team-Snacks/Snacks/wiki/%ED%98%91%EC%97%85-Convention)
 
 
 # 닌자 프로젝트

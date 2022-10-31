@@ -1,6 +1,6 @@
-# 협업 규칙
 협업 시 상황별로 지켜야 할 약속들을 정리해 놓은 문서.
 
+# Task 관련 Convention
 ## 1. Task 진행 전 - Issue 등록 
 
 #### Issue 속성 설정
@@ -60,4 +60,10 @@ Development | PR과 연결할 Issue 설정 (PR 상세 내용에서 Link Keyowrd 
 연결된 이슈 | 해당 PR과 연결할 Issue.
 
 ## 4. Task 진행 및 피드백 완료 후 - Merge
+
+# Code Convention
+## FrontEnd
+prettier 설정 세미콜론 X, single quote
+
+## BackEnd
 

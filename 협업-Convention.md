@@ -60,10 +60,16 @@ Development | PR과 연결할 Issue 설정 (PR 상세 내용에서 Link Keyowrd 
 연결된 이슈 | 해당 PR과 연결할 Issue.
 
 ## 4. Task 진행 및 피드백 완료 후 - Merge
+업데이트 예정.
+
+
+***
+
 
 # Code Convention
-## FrontEnd
+## 1. FrontEnd
 prettier 설정 세미콜론 X, single quote
 
-## BackEnd
+## 2. BackEnd
+업데이트 예정
 

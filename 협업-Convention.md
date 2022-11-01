@@ -14,13 +14,6 @@ Milestone | 진행할 Task가 속할 Milestone.
 Development | 속성에서 "Create a branch" 버튼을 눌러 Task를 진행할 브랜치를 생성.
 예상 마감시간 | Task의 예상 마감시간 (Projects 창에서 설정 가능).
 
-#### Issue 내용 설정
-속성 | 내용
--- | --
-상세 설명 | 진행할 Task에 대한 자세한 설명.
-할 일 | 진행할 Task에서 구체적으로 할 일들.
-특이사항 | Task진행간에 발생한 버그나 특이사항들을 기록.
-
 ## 2. Task 진행 중 - Commit log convention
 > Commit log는 태그와 대상으로 이루어진다. <br>
 > ex) **feat: 로그인 API**
@@ -55,9 +48,10 @@ Development | PR과 연결할 Issue 설정 (PR 상세 내용에서 Link Keyowrd 
 #### PR 내용 설정
 속성 | 내용
 -- | --
+연결된 이슈 | 해당 PR과 연결할 Issue.
 상세 설명 | PR에 대한 상세설명 + 작업한 내용.
 테스트 방법 | 작성한 PR이 잘 동작하는지 확인하기 위한 테스트 방법.
-연결된 이슈 | 해당 PR과 연결할 Issue.
+
 
 ## 4. Task 진행 및 피드백 완료 후 - Merge
 업데이트 예정.

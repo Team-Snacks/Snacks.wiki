@@ -31,3 +31,6 @@ API | OpenAPI 3.0
 일정 : 10월 20일 (목) ~ 10월 28일 (금)
 
 [Repository](https://github.com/Team-Snacks/Snacks-Ninja)
+
+# 명세
+[기능 명세서](https://github.com/Team-Snacks/Snacks/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)

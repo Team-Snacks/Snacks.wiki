@@ -29,7 +29,7 @@
 
 api에 적어도 고유의 id, x, y 좌표, w, h 크기는 필요할 듯
 
-grid layout보다 직접 구현해야 하는 부분이 많을 듯(사이즈 조절, 그리드 내 자유 배치 등)
+grid layout보다 직접 구현해야 하는 부분이 많을 듯(사이즈 조절, 그리드 내 자유 배치(투명한 더미를 사용?) 등)
 
 
 https://user-images.githubusercontent.com/72776427/199656026-41b659c1-0ef6-4e29-afdf-7c4ba11b5059.mov

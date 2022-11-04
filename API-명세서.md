@@ -1,4 +1,4 @@
-## auth
+## Auth
 
 ### POST /auth
 회원가입
@@ -45,7 +45,7 @@
 3. password 불일치
 <br>
 
-## user
+## User
 
 ### GET /user/widgets
 

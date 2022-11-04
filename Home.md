@@ -8,7 +8,7 @@
 # 협업 도구
 피그마 : [https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/snacks?node-id=0%3A1](https://www.figma.com/file/KN52ZgSoePSPsOTm6IZ30e/snacks?node-id=0%3A1)
 
-ERD Cloud : [https://www.erdcloud.com/d/RZR5mecJkXTbhR2oM](https://www.erdcloud.com/d/RZR5mecJkXTbhR2oM)
+ERD Cloud : [https://www.erdcloud.com/d/3i5dRvTEHyvj8ajdq](https://www.erdcloud.com/d/3i5dRvTEHyvj8ajdq)
 
 Github : [https://github.com/Team-Snacks](https://github.com/Team-Snacks)
 

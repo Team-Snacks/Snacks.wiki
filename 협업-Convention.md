@@ -65,5 +65,9 @@ Development | PR과 연결할 Issue 설정 (PR 상세 내용에서 Link Keyowrd 
 prettier 설정 세미콜론 X, single quote
 
 ## 2. BackEnd
-업데이트 예정
+### 1) Style Convention
+Google Java Styleguide를 따른다. <br>
+[Google java styleguide](https://google.github.io/styleguide/javaguide.html)<br>
+[Google java styleguide 번역](https://newwisdom.tistory.com/96)<br>
+[Google java styleguide intellij 설정용 xml파일 다운로드](https://github.com/google/styleguide)<br>
 
